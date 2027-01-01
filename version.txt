@@ -1,4 +1,4 @@
 12.568
 https://github.com/ecmtech31/tractomaj/releases/download/live/TractoMAJ_Bin.zip
-5f9932eca871fecbc9505a7d1d85e56640037ff3d12bf97b844c1d936edc558d
+cf57bdd96f1f4b9a8d3edeec427f34f794c4fc6fada275b947958a7aed521045
 568
